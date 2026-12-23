@@ -89,6 +89,3 @@ Original tutorials:
 
 The document detection and transformation techniques are based on the referenced tutorials. This repository is an independent learning implementation, not an official PyImageSearch project.
 
-## License
-
-See the repository license for usage and redistribution terms.
